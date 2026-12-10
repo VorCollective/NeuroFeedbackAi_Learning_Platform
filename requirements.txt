@@ -5,6 +5,7 @@ matplotlib
 joblib
 tensorflow
 scipy
+scikit-learn
 mne
 Pillow
 PyMuPDF
