@@ -5,7 +5,7 @@ matplotlib
 joblib
 tensorflow
 scipy
-scikit-learn
+scikit-learn==1.9.1
 mne
 Pillow
 PyMuPDF
